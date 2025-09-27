@@ -1,0 +1,30 @@
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  background-color: black;
+  font-family: cursive;
+}
+.dice{
+  width: 300px;
+}
+.dice-message{
+  color: white;
+  font-family: cursive;
+}
+.roll-dice{
+  font-family: cursive;
+  padding: 10px;
+  background-color: rgba(0, 255, 255, 0.37);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+.roll-dice:active{
+  background-color: rgba(0, 255, 255, 0.329);
+}
+.main-container{
+  text-align: center;
+}
